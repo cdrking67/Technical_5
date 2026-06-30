@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brewed Awakenings – Café</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__brand">Brewed Awakenings</a>
+
+      <button class="navbar__toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#menu"   class="navbar__link">Menu</a></li>
+        <li><a href="#about"  class="navbar__link">About</a></li>
+        <li><a href="#footer" class="navbar__link">Visit Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="home">
+    <div class="hero__glow"></div>
+    <div class="hero__inner">
+      <div class="hero__layout">
+
+        <div>
+          <p class="hero__eyebrow">Specialty Coffee · Taguig, BGC , Philippines</p>
+          <h1 class="hero__title">
+            Every cup is a<br>
+            <span class="hero__title--accent">small ceremony.</span>
+          </h1>
+          <p class="hero__sub">
+            Hand-sourced single-origins, roasted in-house each week.
+            Come in, slow down, taste the difference.
+          </p>
+          <a href="#menu" class="btn-primary">Explore the Menu</a>
+        </div>
+
+        <div class="hero__badge" aria-hidden="true">
+          <strong>12+</strong>
+          Origins<br>in rotation
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MENU / CARD GRID ══ -->
+  <section class="menu-section" id="menu">
+    <div class="menu-section__inner">
+
+      <div class="menu-section__header">
+        <p class="section-eyebrow">What we serve</p>
+        <h2 class="section-title">Our Signature Drinks</h2>
+      </div>
+
+      <div class="card-grid">
+
+        <article class="card">
+          <img class="card__img"
+               src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600&q=80"
+               alt="A flat white coffee in a white cup" />
+          <div class="card__body">
+            <h3 class="card__title">Flat White</h3>
+            <p class="card__price">₱150</p>
+            <p class="card__desc">Ristretto double shot with silky micro-foam. Our best-seller since 2018.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__img"
+               src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80"
+               alt="Pour over coffee being brewed on a Hario V60" />
+          <div class="card__body">
+            <h3 class="card__title">Pour Over</h3>
+            <p class="card__price">₱160</p>
+            <p class="card__desc">Single origin, brewed to order on a Hario V60. Ask your barista for today's origin.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__img"
+               src="https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?w=600&q=80"
+               alt="Matcha latte with latte art in a ceramic cup" />
+          <div class="card__body">
+            <h3 class="card__title">Matcha Latte</h3>
+            <p class="card__price">₱170</p>
+            <p class="card__desc">Ceremonial-grade Uji matcha whisked with steamed oat milk. Earthy and smooth.</p>
+          </div>
+        </article>
+
+        <article class="card">
+        <img class="card__img"
+       src="coldbrew.jpg"
+       alt="Cold brew coffee served over a large ice cube" />
+        <div class="card__body">
+         <h3 class="card__title">Cold Brew</h3>
+        <p class="card__price">₱150</p>
+    <p class="card__desc">18-hour steep, served over a single large ice cube. Bold, clean, no bitterness.</p>
+  </div>
+</article>
+
+        <article class="card">
+          <img class="card__img"
+               src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80"
+               alt="Espresso tonic with a slice of citrus" />
+          <div class="card__body">
+            <h3 class="card__title">Espresso Tonic</h3>
+            <p class="card__price">₱170</p>
+            <p class="card__desc">A double shot floated over citrus tonic water. Bright, effervescent, surprising.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__img"
+               src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=600&q=80"
+               alt="Hojicha latte in a tall glass" />
+          <div class="card__body">
+            <h3 class="card__title">Hojicha Latte</h3>
+            <p class="card__price">₱170</p>
+            <p class="card__desc">Roasted green tea with warm steamed milk. Low caffeine, deeply comforting.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <p><span class="footer__accent">Brewed Awakenings</span> — 2-14-6 BGC, Taguig, Philippines</p>
+    <p>Open daily 8 am – 7 pm &nbsp;·&nbsp; © 2026 Brewed Awakenings</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const menu   = document.getElementById('navMenu');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+
+</body>
+</html>
